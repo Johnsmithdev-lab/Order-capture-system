@@ -1,6 +1,6 @@
 # Order Capture System
 
-[[License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE) 
 
 **Shops lose orders on WhatsApp every day. This system captures every order with photo + form, so nothing is missed.**
 
